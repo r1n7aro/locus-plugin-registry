@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T14:51:49Z",
+  "generatedAt": "2026-12-17T10:33:00Z",
   "plugins": [
     {
       "id": "hello-plugin-view",
@@ -57,7 +57,7 @@
         {
           "id": "releaseDownloads",
           "label": "Release downloads",
-          "value": 4243
+          "value": 4246
         }
       ]
     },
